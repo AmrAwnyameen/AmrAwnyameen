@@ -12,9 +12,9 @@
 Passionate about leveraging innovative strategies in Egypt and other countries to transform government services and community ecosystems into digital, data-driven systems, enhancing public service delivery in a faster and more efficient manner.
 
 
-- 🔭 I’m currently working on [Tahaluf Al Emarat ](https://www.tahaluf.ai)
+- 🔭 I’m currently working on [inovola ](https://inovola.co.uk/)
 
-- 📄 Know about my experiences [Resume](https://drive.google.com/file/d/17n6kf3M7jC4o28A9enDuwqS6ufW-n1Cp/view?usp=sharing)
+- 📄 Know about my experiences [Resume](https://drive.google.com/file/d/1zqrp7j5ZQnnDmDqtRzbTbUaW1uaHA6nI/view?usp=sharing)
 
 - 📫 How to reach me **amr.awnyameen@gmail.com**
 
