@@ -1,20 +1,12 @@
 <h1 align="center">Hi 👋, I'm Amr Awny Ameen</h1>
 
 
- Senior .NET Developer with over 5 years of experience specializing in the .NET stack and client-side applications. Proficient in developing secure, high- 
-  performance 
-  applications, having successfully delivered projects across different domains including:
- - Digital transformation for Egyptian ministries
- - Customer loyalty systems
- - Educational platforms
-  - Transportation solutions
-
-Passionate about leveraging innovative strategies in Egypt and other countries to transform government services and community ecosystems into digital, data-driven systems, enhancing public service delivery in a faster and more efficient manner.
-
+Senior Software Engineer (.NET) with 8+ years of experience designing and building secure, scalable platforms across government, banking, fintech, and mobility sectors in Egypt, Saudi Arabia, and the UAE.
+I specialize in delivering end-to-end solutions, from ASP.NET Core APIs and SQL Server backends to Angular frontends. My focus is on transforming complex business requirements and public-service processes into reliable, scalable, and maintainable digital products. 
 
 - 🔭 I’m currently working on [inovola ](https://inovola.co.uk/)
 
-- 📄 Know about my experiences [Resume](https://drive.google.com/file/d/1zqrp7j5ZQnnDmDqtRzbTbUaW1uaHA6nI/view?usp=sharing)
+- 📄 Know about my experiences [Resume](https://drive.google.com/file/d/1EZ7txjbizNwfQeVrVa9uYcr9D-iVAmWM/view?usp=sharing)
 
 - 📫 How to reach me **amr.awnyameen@gmail.com**
 
